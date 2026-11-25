@@ -15,11 +15,11 @@
 
 # Recent podcast episodes
 <!-- BLOG-POST-LIST:START -->
+- [DOP 378: Can AI Take Your On-Call Shift?](https://www.devopsparadox.com/episodes/can-ai-take-your-on-call-shift-378/)
 - [DOP 377: KubeCon North America 2026 Review](https://www.devopsparadox.com/episodes/kubecon-north-america-2026-review-377/)
 - [DOP 376: Secrets Management for AI Agents](https://www.devopsparadox.com/episodes/secrets-management-for-ai-agents-376/)
 - [DOP 375: AI Writes the Code. Who Understands It?](https://www.devopsparadox.com/episodes/ai-writes-the-code-who-understands-it-375/)
 - [DOP 374: Does AI Make Companies More Productive?](https://www.devopsparadox.com/episodes/does-ai-make-companies-more-productive-374/)
-- [DOP 373: Are Layoffs Really Because of AI?](https://www.devopsparadox.com/episodes/are-layoffs-really-because-of-ai-373/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
